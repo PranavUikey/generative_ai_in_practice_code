@@ -1,0 +1,1 @@
+This repository holds the code for Generative AI in Practice: From Transformers to Agentic Systems by Pranav Uikey. Each chapter has a lab: you get a starter file, a test suite and a reference solution. The labs run offline with no API key. The live/ folder has scripts that call real models such as Gemini and Hugging Face.
