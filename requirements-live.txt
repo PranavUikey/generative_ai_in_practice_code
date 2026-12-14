@@ -1,0 +1,9 @@
+# Only for the scripts in live/ (need internet, API keys, large downloads)
+google-genai
+transformers
+torch
+sentencepiece
+sentence-transformers
+langchain-google-genai
+mcp
+crewai
